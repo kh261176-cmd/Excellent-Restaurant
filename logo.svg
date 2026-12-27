@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80">
+<rect width="360" height="80" rx="16" fill="#05070d"/>
+<circle cx="44" cy="40" r="28" fill="#0e1626" stroke="#3b9dff" stroke-width="3"/>
+<path d="M30 24v10q0 6 6 6t6-6V24M36 24v32" fill="none" stroke="#eaf1fb" stroke-width="3" stroke-linecap="round"/>
+<path d="M55 56V24q-9 6-7 20h7" fill="none" stroke="#3b9dff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="41" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#3b9dff">Excellent</text>
+<text x="88" y="62" font-family="Segoe UI, Arial" font-size="15" letter-spacing="3" fill="#eaf1fb">Restaurant</text>
+</svg>

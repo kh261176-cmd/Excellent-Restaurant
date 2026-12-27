@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+<meta charset="UTF-8">
+<meta name="vlewport" content="width=device-width, initial-scale=1.0" >
+<title>ERRS-Home page</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav>
+        <a href="index.html"><img src="logo.svg" alt="Excellent Restaurant" width="200"></a>
+        <a href="index.html">Excellent Restaurant</a>
+        <a href="index.html">Home</a>
+        <a href="Login.html">Login</a>
+       
+    </nav>
+    <main>
+        
+<h1>welcome to Excellent Restaurant</h1>
+<p>Enjouy fresh food and reserve you table online.</p>
+<button id="bookBtn">Book a table</button>
+<div class="ad">
+<span>Special Offer</span>
+<h3>20% OFF on your first booking!</h3>
+<p>Reserve your table online today.</p>
+</div>
+
+
+<h2>Our menu</h2>
+<table border="1" style="border-collapse: collapse; text-align: counter; ">
+<tr>
+    <th>Image</th>
+    <th>Item</th>
+    <th>Price</th>
+
+</tr>
+<tr>
+    <td> <img src="checen.png" alt="Grilled chicken" width="200" height="150" style="object-fit: cover;"></td>
+<td>Grilled chicken  </td>
+<td>35 SAR</td>
+
+</tr>
+
+<tr>
+    <td><img src="seafood.png" alt="seafood pasta" width="200" height="150" style="object-fit: cover;"></th>
+<td>Seafood pasta</td>
+<td>45 SAR</td>
+
+</tr>
+<tr>
+<td><img src="chocolata.png" alt="Chocolata cake" width="200" height="150" style="object-fit: cover;"></td>
+<td>Chocolate cake</td>
+<td>55 SAR</td>
+
+</tr>
+ 
+</table>
+
+
+
+
+</main>
+<footer>
+<img src="logo.svg" alt="Excellent Restaurant" width="180">
+<p>Fresh food, easy online table booking.</p>
+<div class="social">
+<a href="mailto:info@example.com">✉ Email</a>
+<a href="https://wa.me/96650674923" target="_blank">✆ WhatsApp</a>
+<a href="https://instagram.com/USERNAME" target="_blank">◎ Instagram</a>
+</div>
+<a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/ target="> web Accessibity</a>
+<p class="copy">© 2026 Excellent Restaurant. All rights reserved.</p>
+</footer>
+
+<script>
+    
+document.getElementById("bookBtn").addEventListener("click", function () {alert("Please log in to book a table.");
+    window.location.href="login.html";});
+
+</script>
+</body>
+</html>
